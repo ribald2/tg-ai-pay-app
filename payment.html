@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Оплата для бота</title>
+    
+    <script src="https://telegram.org/js/telegram-web-app.js"></script> 
+    
+    <style>
+        body {
+            /* Устанавливаем цвет фона Mini App (можно изменить) */
+            background-color: var(--tg-theme-bg-color, #ffffff); 
+            color: var(--tg-theme-text-color, #000000);
+            font-family: sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Интерфейс оплаты</h1>
+    <p>Эта страница работает как Telegram Mini App.</p>
+    
+    <button onclick="window.Telegram.WebApp.close()">Закрыть окно Mini App</button>
+
+    <script>
+        // Необязательно: расширяем Mini App на всю высоту экрана
+        window.Telegram.WebApp.ready();
+        window.Telegram.WebApp.expand(); 
+    </script>
+</body>
+</html>
